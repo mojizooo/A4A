@@ -3,8 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 .env
-.xlsx
-.csv
+*.xlsx
+*.csv
 venv/
 .venv/
 .idea/
