@@ -1,0 +1,11 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.xlsx
+.csv
+venv/
+.venv/
+.idea/
+.vscode/
